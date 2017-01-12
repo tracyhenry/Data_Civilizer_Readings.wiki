@@ -1,0 +1,1 @@
+http://infolab.stanford.edu/~ullman/mmds/ch3.pdf
